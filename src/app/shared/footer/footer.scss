@@ -1,0 +1,257 @@
+/* footer.component.scss - Angular Material Integration with Exact Dimensions */
+
+#upov-footer {
+  background-color: #203938;
+  width: 100%;
+  font-family: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.footer-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 48px 143px 48px 143px;
+}
+
+.footer-content {
+  display: flex;
+  gap: 240px;
+}
+
+/* Logo Section */
+.footer-logo {
+  flex-shrink: 0;
+  
+  a {
+    display: block;
+  }
+  
+  img {
+    width: 91px;
+    height: 25px;
+    display: block;
+  }
+}
+
+/* Right Content Section */
+.footer-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Description Text */
+.footer-description {
+  margin: 0 0 16px 0;
+  font-family: 'Figtree', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  color: #FFFFFF;
+}
+
+/* Social Media Icons with Material Button Override */
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  
+  .social-icon-button {
+    // Override Material button defaults to match original design
+    width: 37px !important;
+    height: 37px !important;
+    min-width: 37px !important;
+    min-height: 37px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    border: 1px solid #FFFFFF !important;
+    background-color: #1C4240 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none;
+    color: #FFFFFF !important;
+    line-height: 1 !important;
+    
+    // Remove Material button ripple container padding
+    ::ng-deep .mat-mdc-button-touch-target {
+      display: none;
+    }
+    /* FORCE SVG ICON COLOR INSIDE MAT-ICON */
+::ng-deep .social-icon-button mat-icon svg {
+  fill: #ffffff !important;
+}
+
+    // Center the icon
+    ::ng-deep .mat-mdc-button-persistent-ripple {
+      border-radius: 50%;
+    }
+    
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.1) !important;
+      transform: translateY(-2px);
+    }
+    
+    mat-icon {
+      width: 16px !important;
+      height: 16px !important;
+      font-size: 16px !important;
+      line-height: 16px !important;
+      color: #FFFFFF !important;
+      
+      ::ng-deep svg {
+        width: 16px !important;
+        height: 16px !important;
+        fill: currentColor;
+      }
+    }
+  }
+}
+
+/* Divider Line - Override Material Divider */
+::ng-deep .footer-divider {
+  width: 100%;
+  border-top-width: 1px !important;
+  border-top-style: solid !important;
+  border-top-color: #FFFFFF !important;
+  margin: 0 0 16px 0 !important;
+  
+  &.mat-divider {
+    border-top-color: #FFFFFF !important;
+  }
+}
+
+/* Footer Links with Material Button Override */
+.footer-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  
+  .footer-link {
+    // Override Material button defaults
+    font-family: 'Figtree', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    line-height: 19.2px !important;
+    color: #FFFFFF !important;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0 !important;
+    min-width: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    
+    // Remove Material button default styles
+    ::ng-deep .mat-mdc-button-persistent-ripple,
+    ::ng-deep .mat-mdc-button-touch-target {
+      display: none;
+    }
+    
+    // Material button label
+    ::ng-deep .mdc-button__label {
+      font-family: 'Figtree', sans-serif !important;
+      font-size: 16px !important;
+      font-weight: 600 !important;
+      line-height: 19.2px !important;
+    }
+    
+    &:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+      background: transparent !important;
+    }
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 1440px) {
+  .footer-container {
+    padding: 48px 80px;
+  }
+  
+  .footer-content {
+    gap: 120px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer-container {
+    padding: 40px 60px;
+  }
+  
+  .footer-content {
+    gap: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 40px 32px;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    gap: 32px;
+  }
+  
+  .footer-logo {
+    img {
+      width: 80px;
+      height: auto;
+    }
+  }
+  
+  .footer-description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    padding: 32px 16px;
+  }
+  
+  .footer-content {
+    gap: 24px;
+  }
+  
+  .footer-description {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  
+  .footer-social {
+    gap: 8px;
+    
+    .social-icon-button {
+      width: 32px !important;
+      height: 32px !important;
+      min-width: 32px !important;
+      min-height: 32px !important;
+      
+      mat-icon {
+        width: 14px !important;
+        height: 14px !important;
+        font-size: 14px !important;
+        
+        ::ng-deep svg {
+          width: 14px !important;
+          height: 14px !important;
+        }
+      }
+    }
+  }
+  
+  .footer-links {
+    flex-direction: column;
+    gap: 12px;
+    
+    .footer-link {
+      font-size: 14px !important;
+      
+      ::ng-deep .mdc-button__label {
+        font-size: 14px !important;
+      }
+    }
+  }
+}

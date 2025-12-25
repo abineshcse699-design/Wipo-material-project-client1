@@ -1,0 +1,77 @@
+{
+  "HOME": "Home",
+  "FIND_EXPLORE": "Find & Explore",
+  "DATABASES": "Databases",
+  "GENIE_HOME": "GENIE Database",
+  "SEARCH_BY": "Search by specie or authority",
+  "SEARCH_HINT": "You can search in English, German, Spanish or French.",
+  "SEARCH_PLACEHOLDER": "Search by UPOV code, botanical name or common name...",
+  "CLEAR": "Clear",
+  "SEARCH": "Search",
+  "SPECIES": "Species",
+  "LATEST_UPDATED_SPECIES": "Latest updated species",
+  "NO_IMAGE_AVAILABLE": "No image available",
+  "UPDATED": "Updated",
+  "SEARCH_RESULTS": "Search Results",
+  "AUTHORITIES": "Authorities",
+  "AUTHORITY_DETAILS": "Authority Details"
+
+  ,
+  "LOADING_AUTHORITY_DETAILS": "Loading authority details...",
+  "BACK_TO_SEARCH": "Back to Genie Database",
+  "CONTACT_AUTHORITY": "Contact Authority",
+  "PROTECTION_TAB": "Protection",
+  "DUS_TAB": "DUS Guidance and Cooperation",
+  "PROTECTION_TEXT": "This member of the Union <strong>protects the whole or essentially <br>the whole plant kingdom.</strong>",
+  "CONTACT_INFORMATION": "Contact Information",
+  "TAXA_FOR_AUTHORITY": "Taxa for which the authority has practical DUS experience",
+  "SELECT_SPECIE": "Select the specie",
+
+  "description":"UPOV promotes plant breeding worldwide by protecting new plant varieties, contributing to sustainable development and global food security.",
+   "TERMS_OF_USE": "Terms of Use",
+    "PRIVACY": "Privacy Notice",
+    "SITEMAP": "Sitemap",
+    "ACCESSIBILITY": "Accessibility",
+
+
+    "BACK_TO_GENIE_DATABASE": "Back to GENIE Database",
+
+
+    "LOADING_SPECIES_DETAILS": "Loading species details...",
+    "MORE_DETAILS": "More details",
+    "LESS_DETAILS": "Less details",
+    "NO_NOTES": "No notes",
+    "NO_AUTHORITIES_FOUND": "No authorities found matching your criteria.",
+
+    "UPOV_CODE": "UPOV Code",
+    "BOTANICAL_NAME": "UPOV Principal Botanical Name",
+    "CROP_TYPE": "Crop type",
+    "FAMILY": "Family",
+    "OTHER_BOTANICAL_NAMES": "Other botanical names",
+    "COMMON_NAMES": "Common names",
+    "VARIETY_CLASS": "Variety Denomination Class",
+    "TECHNICAL_WORKING_PARTIES": "Technical Working Party(s)",
+    "RELATED_LINKS": "Related links",
+
+    "PROTECTION": "Protection",
+    "DUS_GUIDANCE": "DUS Guidance and Cooperation",
+
+    "TEST_GUIDELINES": "UPOV Test Guidelines",
+    "DRAFTING_AUTHORITY": "Drafting Authority",
+    "AUTHORITIES_WITH_EXPERIENCE": "Authorities with Practical Experience ({{count}})",
+
+    "MEMBERS_OFFERING": "Members of UPOV which offer protection",
+
+
+    "SELECT_AUTHORITY": "Select the authority",
+    "SEARCH_PLACEHOLDERr": "Authority name or ISO code",
+    "HIGHER_BOTANICAL_RANK": "Higher botanical rank",
+    "DOWNLOAD_XLS": "Download as .xls",
+
+    "ADMIN_WEBSITE": "Administrative Website",
+    "LAW_WEBSITE": "Law Website"
+
+
+}
+
+

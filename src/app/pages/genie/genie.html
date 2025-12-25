@@ -1,0 +1,202 @@
+<div class="genie-container">
+
+  <!-- ================= HEADER ================= -->
+  <app-header></app-header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <div class="upov-content">
+
+    <!-- ================= SEARCH BLOCK - ALWAYS VISIBLE ================= -->
+    <section class="search-block" [class.authorities-mode]="searchTypeControl.value === 'authorities'">
+
+      <div class="search-inner">
+
+        <div class="search-header">
+          <h1 class="page-title">{{ 'GENIE_HOME' | translate }}</h1>
+
+          <p class="page-subtitle">
+            {{ 'SEARCH_BY' | translate }}
+          </p>
+
+          <p class="page-hint">
+            {{ 'SEARCH_HINT' | translate }}
+          </p>
+        </div>
+
+        <!-- ================= SEARCH BAR ================= -->
+        <div class="search-wrapper">
+
+          <div
+            class="search-input-container"
+            [class.autocomplete-open]="showAutocomplete && searchResults.length > 0"
+          >
+
+            <mat-icon class="search-icon">search</mat-icon>
+
+            <input
+              type="text"
+              class="search-input"
+              [formControl]="searchControl"
+              [placeholder]="'SEARCH_PLACEHOLDER' | translate"
+              autocomplete="off"
+              (blur)="hideAutocomplete()"
+              (keyup.enter)="onSearchSubmit()"
+            />
+
+            <!-- Clear -->
+            <button
+              class="clear-btn"
+              *ngIf="searchControl.value"
+              (click)="clearSearchInput()"
+              type="button">
+              <mat-icon>close</mat-icon>
+            </button>
+
+            <span
+              class="clear-text"
+              *ngIf="searchControl.value"
+              (click)="clearSearchInput()">
+              {{ 'CLEAR' | translate }}
+            </span>
+
+            <!-- Toggle -->
+            <div class="search-toggle">
+              <mat-button-toggle-group
+                [formControl]="searchTypeControl"
+                class="toggle-group"
+                [hideSingleSelectionIndicator]="true">
+                <mat-button-toggle value="species">{{ 'SPECIES' | translate }}</mat-button-toggle>
+                <mat-button-toggle value="authorities">{{ 'AUTHORITIES' | translate }}</mat-button-toggle>
+              </mat-button-toggle-group>
+            </div>
+
+            <!-- Autocomplete -->
+            <div
+              class="autocomplete-dropdown"
+              *ngIf="showAutocomplete && searchControl.value &&
+                     ((searchTypeControl.value === 'species' && searchControl.value.length >= 3) ||
+                      (searchTypeControl.value === 'authorities' && searchControl.value.length >= 2)) &&
+                     !showResults">
+
+              <div
+                class="autocomplete-results"
+                *ngIf="!isSearching && searchResults.length > 0">
+
+                <div
+                  class="autocomplete-item"
+                  *ngFor="let item of searchResults.slice(0, 8)"
+                  (mousedown)="selectSpecies(item)">
+                  <div class="autocomplete-main">
+                    {{ searchTypeControl.value === 'species' ? item.upovCode : item.name }}
+                  </div>
+                  <div class="autocomplete-sub">
+                    {{ searchTypeControl.value === 'species' ? item.botanicalName : item.isoCode }}
+                  </div>
+                </div>
+              </div>
+
+              <div class="autocomplete-loading" *ngIf="isSearching">
+                <mat-spinner diameter="20"></mat-spinner>
+                <span>Searching...</span>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Search button -->
+          <button
+            mat-raised-button
+            class="search-btn"
+            (click)="onSearchSubmit()">
+            {{ 'SEARCH' | translate }}
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= PADDED CONTENT - ONLY SHOW WHEN NOT IN RESULTS ================= -->
+    <div class="container-fluid" *ngIf="!showResults">
+
+      <!-- ================= LATEST UPDATED SPECIES ================= -->
+      <section class="latest-section">
+
+        <div class="species-header">
+          <h2 class="species-header-title">{{ 'LATEST_UPDATED_SPECIES' | translate }}</h2>
+        </div>
+
+        <div class="species-grid">
+          <div
+            class="species-card"
+            *ngFor="let species of latestSpecies"
+            (click)="selectSpecies(species)">
+
+            <div class="species-content">
+              <div class="species-code-row">
+                <mat-icon class="species-icon">spa</mat-icon>
+                <span class="species-code">{{ species.upovCode }}</span>
+              </div>
+
+              <h3 class="species-name">{{ species.botanicalName }}</h3>
+
+              <p class="species-common" *ngIf="species.commonName">
+                {{ species.commonName }}
+              </p>
+
+              <p class="species-family" *ngIf="species.family">
+                {{ species.family }}
+              </p>
+
+              <p class="species-crop-type" *ngIf="species.fullDetails?.cropType">
+                {{ species.fullDetails.cropType }}
+              </p>
+            </div>
+
+            <div class="species-image-wrapper">
+              <img
+                *ngIf="species.imageUrl"
+                [src]="species.imageUrl"
+                [alt]="species.botanicalName"
+                class="species-image" />
+
+              <div
+                *ngIf="!species.imageUrl"
+                class="species-placeholder-image">
+                <span class="no-image-text">{{ 'NO_IMAGE_AVAILABLE' | translate }}</span>
+              </div>
+
+              <span class="updated-badge">{{ 'UPDATED' | translate }}</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ================= RESULTS COMPONENTS ================= -->
+    <ng-container *ngIf="showResults">
+
+      <!-- Species Results -->
+      <app-genie-species-results
+        *ngIf="currentSearchType === 'species'"
+        [searchQuery]="searchQuery"
+        (backToHome)="onBackToHome()"
+      ></app-genie-species-results>
+
+      <!-- Authority Results -->
+      <app-genie-authority-results
+        *ngIf="currentSearchType === 'authorities'"
+        [searchQuery]="searchQuery"
+        (backToHome)="onBackToHome()"
+      ></app-genie-authority-results>
+
+    </ng-container>
+
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <app-footer></app-footer>
+</div>

@@ -1,0 +1,87 @@
+<!-- footer.component.html -->
+<footer id="upov-footer">
+  <div class="footer-container">
+    <div class="footer-content">
+      <!-- Logo Section -->
+      <div class="footer-logo">
+        <a href="https://www.upov.int/">
+          <img src="https://www.wipo.int/web-assets/images/upov-logo-white.png" alt="UPOV logo">
+        </a>
+      </div>
+
+      <!-- Content Section -->
+      <div class="footer-right">
+        <p class="footer-description">{{'description'|translate }}</p>
+
+        <!-- Social Media Icons -->
+       <div class="footer-social">
+  <button
+    mat-icon-button
+    class="social-icon-button"
+    aria-label="X (Twitter)"
+    (click)="openLink('https://x.com/upovint')">
+    <mat-icon svgIcon="x-twitter"></mat-icon>
+  </button>
+
+  <button
+    mat-icon-button
+    class="social-icon-button"
+    aria-label="LinkedIn"
+    (click)="openLink('https://www.linkedin.com/company/upov-official')">
+    <mat-icon svgIcon="linkedin"></mat-icon>
+  </button>
+
+  <button
+    mat-icon-button
+    class="social-icon-button"
+    aria-label="YouTube"
+    (click)="openLink('https://www.youtube.com/upov')">
+    <mat-icon svgIcon="youtube"></mat-icon>
+  </button>
+
+  <button
+    mat-icon-button
+    class="social-icon-button"
+    aria-label="Email"
+    (click)="openLink('https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7254478502912053248')">
+    <mat-icon svgIcon="email-custom"></mat-icon>
+  </button>
+</div>
+
+
+        <!-- Divider Line -->
+        <mat-divider class="footer-divider"></mat-divider>
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <a [href]="'https://www.upov.int/' + lang + '/web/upov/terms-of-use'"
+             target="_blank"
+             mat-button
+             class="footer-link">
+             {{ 'TERMS_OF_USE' | translate }}
+
+          </a>
+          <a [href]="'https://www.upov.int/' + lang + '/web/upov/privacy-notice'"
+             target="_blank"
+             mat-button
+             class="footer-link">
+             {{   'PRIVACY' | translate  }}
+          </a>
+          <a [href]="'https://www.upov.int/' + lang + '/web/upov/sitemap'"
+             target="_blank"
+             mat-button
+             class="footer-link">
+            {{ 'SITEMAP' | translate }}
+          </a>
+          <a [href]="'https://www.upov.int/' + lang + '/web/upov/accessibility'"
+             target="_blank"
+             mat-button
+             class="footer-link">
+            {{ 'ACCESSIBILITY' | translate }}
+
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

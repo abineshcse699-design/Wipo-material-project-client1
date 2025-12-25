@@ -1,0 +1,70 @@
+{
+  "HOME": "Startseite",
+  "FIND_EXPLORE": "Suchen & Entdecken",
+  "DATABASES": "Datenbanken",
+  "GENIE_HOME": "GENIE-Datenbank",
+  "SEARCH_BY": "Suche nach Art oder Behörde",
+  "SEARCH_HINT": "Sie können auf Englisch, Deutsch, Spanisch oder Französisch suchen.",
+  "SEARCH_PLACEHOLDER": "Suche nach UPOV-Code, botanischem Namen oder Trivialnamen...",
+  "CLEAR": "Zurücksetzen",
+  "SEARCH": "Suchen",
+  "SPECIES": "Arten",
+  "LATEST_UPDATED_SPECIES": "Kürzlich aktualisierte Arten",
+  "NO_IMAGE_AVAILABLE": "Kein Bild verfügbar",
+  "UPDATED": "Aktualisiert",
+  "SEARCH_RESULTS": "Suchergebnisse",
+  "AUTHORITIES": "Behörden",
+  "AUTHORITY_DETAILS": "Behördendetails",
+  "LOADING_AUTHORITY_DETAILS": "Behördendetails werden geladen...",
+  "BACK_TO_SEARCH": "Zurück zur GENIE-Datenbank",
+  "CONTACT_AUTHORITY": "Behörde kontaktieren",
+  "PROTECTION_TAB": "Schutz",
+  "DUS_TAB": "DUS-Leitlinien und Zusammenarbeit",
+  "PROTECTION_TEXT": "Dieses Unionsmitglied <strong>schützt das gesamte oder nahezu <br>das gesamte Pflanzenreich.</strong>",
+  "CONTACT_INFORMATION": "Kontaktinformationen",
+  "TAXA_FOR_AUTHORITY": "Taxa, für die die Behörde praktische DUS-Erfahrung hat",
+  "SELECT_SPECIE": "Art auswählen",
+  "description":"Die UPOV fördert weltweit die Pflanzenzüchtung durch den Schutz neuer Pflanzensorten und leistet damit einen Beitrag zur nachhaltigen Entwicklung und zur globalen Ernährungssicherheit.",
+    "TERMS_OF_USE": "Nutzungsbedingungen",
+    "PRIVACY": "Datenschutzhinweis",
+    "SITEMAP": "Sitemap",
+    "ACCESSIBILITY": "Barrierefreiheit",
+     "BACK_TO_GENIE_DATABASE": "Zurück zur Genie-Datenbank",
+
+
+     
+  "LOADING_SPECIES_DETAILS": "Details zur Art werden geladen...",
+  "MORE_DETAILS": "Mehr Details",
+  "LESS_DETAILS": "Weniger Details",
+  "NO_NOTES": "Keine Hinweise",
+  "NO_AUTHORITIES_FOUND": "Keine Behörden gefunden, die Ihren Kriterien entsprechen.",
+
+  "UPOV_CODE": "UPOV-Code",
+  "BOTANICAL_NAME": "UPOV-hauptsächlicher botanischer Name",
+  "CROP_TYPE": "Kulturart",
+  "FAMILY": "Familie",
+  "OTHER_BOTANICAL_NAMES": "Weitere botanische Namen",
+  "COMMON_NAMES": "Gebräuchliche Namen",
+  "VARIETY_CLASS": "Klasse der Sortenbezeichnung",
+  "TECHNICAL_WORKING_PARTIES": "Technische Arbeitsgruppe(n)",
+  "RELATED_LINKS": "Zugehörige Links",
+
+  "PROTECTION": "Schutz",
+  "DUS_GUIDANCE": "DUS-Leitlinien und Zusammenarbeit",
+
+  "TEST_GUIDELINES": "UPOV-Prüfrichtlinien",
+  "DRAFTING_AUTHORITY": "Ausarbeitende Behörde",
+  "AUTHORITIES_WITH_EXPERIENCE": "Behörden mit praktischer Erfahrung ({{count}})",
+
+  "MEMBERS_OFFERING": "UPOV-Mitglieder, die Schutz gewähren",
+
+  "SELECT_AUTHORITY": "Behörde auswählen",
+  "SEARCH_PLACEHOLDERr": "Name der Behörde oder ISO-Code",
+  "HIGHER_BOTANICAL_RANK": "Höherer botanischer Rang",
+  "DOWNLOAD_XLS": "Als .xls herunterladen",
+
+  "ADMIN_WEBSITE": "Verwaltungswebsite",
+  "LAW_WEBSITE": "Rechtswebsite"
+
+
+}

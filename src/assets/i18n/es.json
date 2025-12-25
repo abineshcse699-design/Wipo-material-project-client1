@@ -1,0 +1,75 @@
+{
+  "HOME": "Inicio",
+  "FIND_EXPLORE": "Buscar y Explorar",
+  "DATABASES": "Bases de datos",
+  "GENIE_HOME": "Base de datos GENIE",
+  "SEARCH_BY": "Buscar por especie o autoridad",
+  "SEARCH_HINT": "Puede buscar en inglés, alemán, español o francés.",
+  "SEARCH_PLACEHOLDER": "Buscar por código UPOV, nombre botánico o nombre común...",
+  "CLEAR": "Limpiar",
+  "SEARCH": "Buscar",
+  "SPECIES": "Especies",
+  "LATEST_UPDATED_SPECIES": "Especies actualizadas recientemente",
+  "NO_IMAGE_AVAILABLE": "No hay imagen disponible",
+  "UPDATED": "Actualizado",
+  "SEARCH_RESULTS": "Resultados de búsqueda",
+  "AUTHORITIES": "Autoridades",
+  "AUTHORITY_DETAILS": "Detalles de la autoridad"
+
+  ,
+  "LOADING_AUTHORITY_DETAILS": "Cargando detalles de la autoridad...",
+  "BACK_TO_SEARCH": "Volver a la base de datos GENIE",
+  "CONTACT_AUTHORITY": "Contactar con la autoridad",
+  "PROTECTION_TAB": "Protección",
+  "DUS_TAB": "DUS Guía y Cooperación",
+  "PROTECTION_TEXT": "Este miembro de la Unión <strong>protege todo o, esencialmente, <br>el conjunto del reino vegetal.</strong>",
+  "CONTACT_INFORMATION": "Información de contacto",
+  "TAXA_FOR_AUTHORITY": "Taxones para los que la autoridad tiene experiencia práctica en DUS",
+  "SELECT_SPECIE": "Seleccione la especie",
+  "description":"La UPOV promueve la mejora vegetal en todo el mundo mediante la protección de nuevas variedades vegetales, contribuyendo así al desarrollo sostenible y a la seguridad alimentaria mundial.",
+
+    "TERMS_OF_USE": "Condiciones de uso",
+    "PRIVACY": "Aviso de privacidad",
+    "SITEMAP": "Mapa del sitio",
+    "ACCESSIBILITY": "Accesibilidad",
+     "BACK_TO_GENIE_DATABASE": "Volver a la base de datos Genie",
+
+
+
+  "LOADING_SPECIES_DETAILS": "Cargando detalles de la especie...",
+  "MORE_DETAILS": "Más detalles",
+  "LESS_DETAILS": "Menos detalles",
+  "NO_NOTES": "Sin notas",
+  "NO_AUTHORITIES_FOUND": "No se encontraron autoridades que coincidan con sus criterios.",
+
+  "UPOV_CODE": "Código UPOV",
+  "BOTANICAL_NAME": "Nombre botánico principal UPOV",
+  "CROP_TYPE": "Tipo de cultivo",
+  "FAMILY": "Familia",
+  "OTHER_BOTANICAL_NAMES": "Otros nombres botánicos",
+  "COMMON_NAMES": "Nombres comunes",
+  "VARIETY_CLASS": "Clase de denominación varietal",
+  "TECHNICAL_WORKING_PARTIES": "Grupo(s) de trabajo técnico",
+  "RELATED_LINKS": "Enlaces relacionados",
+
+  "PROTECTION": "Protección",
+  "DUS_GUIDANCE": "Orientación y cooperación DUS",
+
+  "TEST_GUIDELINES": "Directrices de ensayo UPOV",
+  "DRAFTING_AUTHORITY": "Autoridad redactora",
+  "AUTHORITIES_WITH_EXPERIENCE": "Autoridades con experiencia práctica ({{count}})",
+
+  "MEMBERS_OFFERING": "Miembros de la UPOV que ofrecen protección",
+
+  "SELECT_AUTHORITY": "Seleccionar la autoridad",
+  "SEARCH_PLACEHOLDERr": "Nombre de la autoridad o código ISO",
+  "HIGHER_BOTANICAL_RANK": "Rango botánico superior",
+  "DOWNLOAD_XLS": "Descargar como .xls",
+
+  "ADMIN_WEBSITE": "Sitio administrativo",
+  "LAW_WEBSITE": "Sitio legal"
+
+
+
+}
+

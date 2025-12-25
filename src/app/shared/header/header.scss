@@ -1,0 +1,344 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Override Material Design defaults */
+::ng-deep {
+  .mat-toolbar {
+    padding: 0 !important;
+  }
+
+  .mat-mdc-button {
+    min-width: auto !important;
+    padding: 0 !important;
+  }
+
+  .mat-mdc-icon-button {
+    padding: 0 !important;
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  .mat-icon {
+    width: auto !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+}
+
+/* Wrapper for entire header section */
+#upov-header {
+  width: 100%;
+  background-color: #1C4240;
+}
+
+.upov-header-main {
+  width: 100%;
+}
+
+.header {
+  background-color: #1C4240 !important;
+  color: #ffffff !important;
+  font-family: 'Figtree', 'Roboto', "Helvetica Neue", sans-serif !important;
+  width: 100%;
+  height: 69px !important; /* EXACT Figma height */
+  margin: 0;
+  padding: 0 !important;
+  min-height: 69px !important;
+  max-height: 69px !important;
+}
+
+.header-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 140px; /* Exact left/right padding from Figma */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 69px; /* EXACT Figma height */
+  box-sizing: border-box;
+}
+
+.header-logo {
+  flex-shrink: 0;
+  height: 25px;
+  display: flex;
+  align-items: center;
+
+  a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    line-height: 0;
+  }
+
+  img {
+    height: 25px; /* EXACT from Figma */
+    width: 91.46px; /* EXACT from Figma */
+    display: block;
+  }
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex: 1;
+  justify-content: flex-end;
+  height: 69px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 69px;
+}
+
+.nav-item {
+  position: relative;
+  height: 69px;
+  display: flex;
+  align-items: center;
+
+  &.has-dropdown {
+    position: relative;
+  }
+}
+
+.nav-link {
+  color: #ffffff !important;
+  text-decoration: none;
+  font-size: 13px !important; /* EXACT from Figma */
+  font-weight: 800 !important; /* EXACT from Figma */
+  letter-spacing: 0.5px !important;
+  padding: 0 16px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px;
+  background: none !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+  font-family: 'Figtree', sans-serif !important;
+  height: 69px !important; /* Full header height */
+  box-sizing: border-box;
+  text-transform: uppercase !important;
+  border-radius: 0 !important;
+  line-height: normal !important;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+  }
+
+  &.mat-mdc-button {
+    min-width: auto !important;
+  }
+}
+
+.dropdown-toggle {
+  .dropdown-icon {
+    width: 8px;
+    height: 5px;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+  }
+
+  &:hover .dropdown-icon {
+    transform: translateY(1px);
+  }
+
+  &.active .dropdown-icon {
+    transform: rotate(180deg);
+  }
+}
+
+/* Material Menu Overrides */
+::ng-deep {
+  .upov-dropdown.mat-mdc-menu-panel {
+    background-color: #DADE14 !important;
+    min-width: 280px !important;
+    max-width: none !important;
+    border-radius: 0 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    margin-top: 0 !important;
+  }
+
+  .upov-dropdown .mat-mdc-menu-content {
+    padding: 0 !important;
+  }
+
+  .dropdown-content {
+    padding: 0;
+    width: 100%;
+  }
+}
+
+.dropdown-section {
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.dropdown-heading {
+  color: #1C4240;
+  font-size: 16px;
+  font-weight: 700; /* Bold */
+  margin: 0 0 12px 0;
+  padding: 0;
+  font-family: 'Figtree', 'Roboto', sans-serif;
+  line-height: 1.2;
+}
+
+.dropdown-link {
+  display: block;
+  color: #1C4240;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500; /* Medium */
+  padding: 10px 0;
+  transition: padding-left 0.3s ease;
+  font-family: 'Figtree', 'Roboto', sans-serif;
+  line-height: 1.4;
+
+  &:hover {
+    padding-left: 8px;
+  }
+}
+
+// Simple menu style (FILE & MANAGE, ABOUT UPOV)
+::ng-deep {
+  .simple-menu.mat-mdc-menu-panel {
+    .dropdown-link {
+      padding: 16px 24px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      margin: 0;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      &:hover {
+        padding-left: 32px;
+      }
+    }
+  }
+}
+
+.search-btn {
+  background: none !important;
+  border: none !important;
+  color: #ffffff !important;
+  cursor: pointer;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 0 !important;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+  width: 24px !important; /* EXACT from Figma - Image 1 */
+  height: 24px !important; /* EXACT from Figma - Image 1 */
+  margin-left: 8px;
+  position: relative;
+  min-width: 24px !important;
+  min-height: 24px !important;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+  }
+
+  svg {
+    width: 18px; /* EXACT from Figma - Image 2 */
+    height: 18px; /* EXACT from Figma - Image 2 */
+    position: absolute;
+    top: 3px; /* EXACT from Figma - Image 2 */
+    left: 3px; /* EXACT from Figma - Image 2 */
+  }
+
+  .mat-icon {
+    width: 18px !important;
+    height: 18px !important;
+  }
+}
+
+/* Breadcrumb - EXACT Figma Dimensions - NO GAP */
+/* Height: 40px EXACT */
+#upov-breadcrumb {
+  background: #DADE14;
+  width: 100%;
+  height: 40px; /* EXACT Figma height */
+  display: flex;
+  align-items: center;
+  margin: 0; /* NO GAP */
+  padding: 0;
+
+  nav {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 140px; /* Match header padding */
+    height: 100%;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  .breadcrumb {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    height: 100%;
+  }
+
+  .breadcrumb-item {
+    font-size: 16px; /* EXACT Body/Medium/16px */
+    font-weight: 500; /* Medium */
+    font-family: 'Figtree', 'Roboto', sans-serif;
+    color: #1C4240;
+    line-height: 19px; /* EXACT from Figma */
+    display: flex;
+    align-items: center;
+
+    &:not(:last-child)::after {
+      content: '/';
+      padding: 0 8px;
+      color: #1C4240;
+    }
+
+    .breadcrumb-link {
+      color: #1C4240;
+      text-decoration: none;
+      font-weight: 800;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    .breadcrumb-text-truncate {
+      display: inline;
+    }
+
+    &.active,
+    .active {
+      color: #1C4240;
+      font-weight: 500;
+    }
+  }
+}
